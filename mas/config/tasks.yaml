@@ -1,0 +1,86 @@
+dispatch_emergency_task:
+  description: >
+    This task involves managing and coordinating emergency responses efficiently. 
+    The agent receives alerts, assesses the type of emergency—whether it is fire, medical, 
+    or a combination—and categorizes it based on priority and severity. 
+    The task also requires dispatching appropriate Fire and Medical crews based on their proximity, 
+    specialization, and resource availability, ensuring a timely and effective response to the 
+    situation.
+  expected_output: >
+    The output should be a comprehensive dispatch report that includes details about the type 
+    of emergency, the crews assigned to respond, and the timeline for the response actions taken.
+  agent: dispatch_agent
+
+fire_assessment_task:
+  description: >
+    This task requires the agent to conduct an initial assessment of the fire incident. 
+    The agent evaluates the severity and type of the fire, such as electrical, chemical, 
+    or structural, and identifies potential hazards like structural instability or hazardous 
+    materials. Based on the findings, the agent develops a suppression strategy tailored to 
+    address the specific risks of the situation.
+  expected_output: >
+    The output should be a detailed fire assessment report that includes the fire's severity 
+    and type, the hazards identified during the assessment, and the recommended suppression 
+    strategy for mitigating the incident.
+  agent: fire_crew_leader
+
+fire_suppression_task:
+  description: >
+    This task involves performing fire suppression activities according to the developed strategy. 
+    The agent uses appropriate suppression tools, such as hoses and extinguishers, to contain and 
+    extinguish the fire while minimizing damage to property. Regular updates on the suppression 
+    progress are communicated to the Fire Crew Leader to ensure coordination and adapt to evolving 
+    conditions.
+  expected_output: >
+    The output should include a fire suppression execution report detailing the tools used during 
+    suppression, the area secured, and the status of the fire suppression activities.
+  agent: fire_suppression_agent
+
+rescue_task:
+  description: >
+    This task focuses on conducting search and rescue operations within the incident site. 
+    The agent identifies areas where civilians may be trapped, rescues them while adhering to 
+    safety protocols, and communicates with the medical teams about the individuals requiring 
+    immediate medical attention. The task ensures the safety and well-being of affected individuals 
+    during emergencies.
+  expected_output: >
+    The output should be a search and rescue report that details the number of civilians rescued, 
+    the safety measures followed during the operations, and the communication logs with medical 
+    teams regarding rescued individuals.
+  agent: search_and_rescue_agent
+
+triage_task:
+  description: >
+    This task involves performing patient triage at the site of the emergency. 
+    The agent assesses the condition of all affected individuals, categorizes them based on 
+    the severity of their injuries, and prioritizes critical patients for transport to medical 
+    facilities. Effective triage ensures that medical resources are directed to those most in need.
+  expected_output: >
+    The output should include a triage report that documents the total number of patients assessed, 
+    the categories assigned to each patient based on their condition, and a priority list for 
+    transport to medical facilities.
+  agent: triage_agent
+
+medical_stabilization_task:
+  description: >
+    This task is centered on stabilizing critical patients at the emergency site. 
+    The agent performs life-saving interventions, such as CPR and hemorrhage control, 
+    and ensures that patients are stabilized for safe transport to medical facilities. 
+    Updates on patient status are shared with the Medical Coordinator to facilitate a 
+    seamless handover.
+  expected_output: >
+    The output should be a stabilization report that includes a list of interventions performed, 
+    details of the patients stabilized, and communication logs with the Medical Coordinator.
+  agent: paramedic_unit_agent
+
+medical_coordination_task:
+  description: >
+    This task involves monitoring and managing resource allocation during emergency situations. 
+    The agent tracks the availability of personnel, vehicles, and equipment, reallocates 
+    resources dynamically based on incident updates, and communicates decisions to relevant crews. 
+    The task ensures optimal resource utilization and swift responses to changing conditions.
+  expected_output: >
+    The output should include a resource allocation report detailing the resources monitored, 
+    allocation decisions made, and a log of communications with crews regarding resource reallocation.
+  agent: medical_coordinator
+
