@@ -1,0 +1,47 @@
+Critical Flow Result: **Resource Allocation Report**
+
+**Date:** [Current Date]
+**Time:** [Current Time]
+
+**Monitored Resources:**
+
+*   **Personnel:**
+    *   10 Paramedics
+    *   5 Medical Coordinators
+    *   2 Communication Officers
+*   **Vehicles:**
+    *   8 Ambulances (Type A)
+    *   2 Ambulances (Type B)
+    *   1 Command Center Vehicle
+*   **Equipment:**
+    *   Oxygen Therapy Machines (10 units)
+    *   Defibrillators (5 units)
+    *   Advanced Life Support Equipment (2 units)
+    *   Neurological Assessment Kits (2 units)
+    *   Stabilization Devices (2 units)
+
+**Allocation Decisions Made:**
+
+*   **Category I Patients:** Transported to Medical Facility Alpha using Ambulances (Type A) with oxygen therapy and advanced life support equipment.
+*   **Category II Patients:** Transported once resources become available, utilizing Ambulances (Type B) or Command Center Vehicle for lighter loads.
+
+**Log of Communications with Crews:**
+
+1.  **Paramedic Unit Agent Response to "Priority transport for Patient A":**
+    *   Medical Coordinator: "Confirming transportation to Medical Facility Alpha immediately."
+    *   Paramedic Unit Agent Response: "Transporting Patient A as per instructions."
+2.  **Medical Coordinator Communication Regarding Patient B:**
+    *   Medical Coordinator: "Update on Patient B, Building A. Multiple burns and advanced life support required."
+    *   Paramedic Unit Agent Response: "Advanced life support administered to Patient B. Transporting to Medical Facility Alpha as soon as possible."
+3.  **Communication with Crews Regarding Resource Reallocation:**
+    *   Medical Coordinator: "Confirm transport for patients in Category I. Reallocate resources as necessary."
+
+**Transport Status Update:**
+
+1.  Patients in Category I are being transported to Medical Facility Alpha immediately using Ambulances (Type A) equipped with oxygen therapy and advanced life support equipment.
+2.  Patients in Category II will be transported once resources become available, utilizing Ambulances (Type B) or Command Center Vehicle for lighter loads.
+
+**Additional Notes:**
+
+*   Continuous monitoring of patients' vital signs and condition
+*   Update Medical Coordinator on patient status and transport plans as necessary

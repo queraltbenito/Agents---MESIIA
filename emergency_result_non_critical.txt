@@ -1,0 +1,58 @@
+Non-Critical Flow Result: **Resource Allocation Report**
+
+**Date:** [Current Date]
+**Time:** [Current Time]
+
+**Resources Monitored:**
+
+1. **Personnel:**
+	* Medical Coordinators (2)
+	* Emergency Medical Technicians (EMTs) (4)
+	* Paramedics (4)
+	* Trauma Surgeons (2)
+2. **Vehicles:**
+	* Ambulances (3)
+	* Helicopters (1)
+	* Ground Transport Vehicles (2)
+3. **Equipment:**
+	* Defibrillators (4)
+	* Oxygen tanks and masks (6)
+	* IV fluids and administration sets (12)
+	* Tourniquets and hemostatic agents (10)
+
+**Resource Allocation Decisions Made:**
+
+1. **Red Category Patients (Immediate Medical Attention Required):**
+	* P01: Transported to Level 1 Trauma Center via helicopter, accompanied by Paramedic
+	* P02: Transported to Level 1 Trauma Center via ambulance, accompanied by EMT and Paramedic
+	* P03: Transported to Level 1 Trauma Center via ambulance, accompanied by EMT and Paramedic
+2. **Yellow Category Patients (Medical Attention Required):**
+	* P04: Transported to standard hospital facility via ground transport vehicle, accompanied by EMT
+	* P05: Transported to standard hospital facility via ground transport vehicle, accompanied by EMT
+	* P06: Transported to standard hospital facility via ambulance, accompanied by Paramedic and EMT
+
+**Resource Reallocation Decisions Made Due to Incident Updates:**
+
+1. **10:00 AM**: Notified Medical Coordinator of stabilization progress on Red Category patients.
+2. **10:15 AM**: Requested additional medical supplies, including tourniquets and hemostatic agents, for transport to Level 1 Trauma Center.
+
+**Communication Logs with Crews Regarding Resource Reallocation:**
+
+* **09:45 AM**: Sent updated triage report to Medical Coordinator
+* **10:00 AM**: Notified EMTs and Paramedics of stabilization progress on Red Category patients.
+* **10:15 AM**: Requested additional medical supplies from Logistics Team.
+* **10:30 AM**: Updated patient status with Medical Coordinator, confirming readiness for transport.
+
+**Next Steps:**
+
+1. Continue to monitor patient vital signs during transport
+2. Ensure proper documentation of interventions performed and patient stabilization progress
+3. Maintain open communication with Medical Coordinator regarding any changes in patient status or transportation details
+
+**Resource Utilization Report:**
+
+* Total personnel utilized: 12
+* Total vehicles utilized: 6
+* Total equipment utilized: 24
+
+This report reflects the efficient allocation of resources to ensure timely and effective medical attention for patients during emergency situations.
